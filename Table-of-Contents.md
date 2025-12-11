@@ -1,31 +1,49 @@
 # AWARE Network Measurement Project Wiki
 
-## Project Overview
-- [[Project Summary]]
-- [[Background and Problem Context]]
-- [[System Architecture Overview]]
+# Table of Contents
 
-## Technical Documentation
-- [[AWARE Framework Setup Guide]]
-- [[Data Flow and Logging Pipeline]]
-- [[Mobile App Structure]]
-- [[Backend Study Server Details]]
-- [[Python Analysis Workflow]]
+1. [[Introduction]]
 
-## Privacy & Ethics
-- [[Privacy Threat Model]]
-- [[Local Differential Privacy Design]]
-- [[Ethical and Legal Considerations]]
+2. [[Background and Problem Context]]
 
-## Evaluation
-- [[Evaluation Methodology]]
-- [[Test Results and Findings]]
+3. [[System Overview and Data Flow]]
+   - [[Mobile Measurement Application]]
+   - [[Foreground Service]]
+   - [[User Interface]]
+   - [[Backend Study Server]]
+   - [[Analysis Tools]]
 
-## Knowledge Gained
-- [[New Technologies and Skills Learned]]
-- [[Lessons Learned]]
+4. [[Privacy Threat Model]]
+   - [[Identifiability of Mobility Patterns]]
+   - [[Location-Based Inference Risks]]
+   - [[Membership and Participation Disclosure]]
+   - [[Potential for Function Creep]]
 
-## Team & Development
-- [[Roles and Personal Contributions]]
-- [[Meeting Notes and Sprint Log]]
-- [[Next Steps for Future Teams]]
+5. [[Local Differential Privacy Design]]
+   - [[Noise Mechanisms]]
+   - [[Role of the Privacy Budget]]
+   - [[Industry Comparisons]]
+
+6. [[Ethical and Legal Considerations]]
+   - [[Informed Consent]]
+   - [[Data Governance]]
+   - [[Institutional and Legal Context]]
+
+7. [[Energy Efficiency and User Experience Constraints]]
+   - [[Battery and Performance Considerations]]
+   - [[Usability Requirements]]
+
+8. [[Evaluation Plan and Results]]
+   - [[Structured Evaluation Overview]]
+   - [[Data-Collection Reliability]]
+   - [[Visualization-Based Validation]]
+   - [[Battery and UX Observations]]
+
+9. [[New Knowledge and Skills Developed]]
+   - [[Technical Learning]]
+   - [[Privacy & Ethical Knowledge]]
+   - [[Collaboration Tools]]
+
+10. [[Personal Contributions]]
+
+11. [[Conclusion]]
