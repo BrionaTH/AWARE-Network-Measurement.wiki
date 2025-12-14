@@ -1,0 +1,1 @@
+The technical architecture for the Secure UConn Network Measurement application consists of four interconnected components: the mobile measurement app, the user interface, the AWARE study server, and a Python-based analysis pipeline. The system was intentionally designed to be modular so future teams can extend or modify individual pieces without redesigning the entire framework.
