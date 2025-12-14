@@ -2,7 +2,7 @@
 
 # Table of Contents
 
-#1. [[Introduction]]
+1. [[Introduction]]
 
 2. [[Background and Problem Context]]
 
