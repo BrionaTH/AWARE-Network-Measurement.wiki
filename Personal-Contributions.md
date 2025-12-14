@@ -1,0 +1,5 @@
+Personal Contributions 
+
+My contributions included conducting detailed background research, preparing the privacy threat model, developing ethical analyses, and documenting the rationale behind our design choices. I tested the app, exported CSVs, reviewed performance plots, and collaborated on evaluation activities. I also contributed substantially to project documentation, summarizing technical design and privacy reasoning for our sponsor and future teams.
+
+Beyond my research-focused responsibilities, I also played a role in bridging communication between teammates working on different components. I helped translate technical implementation details into accessible explanations for our sponsor and for future teams, ensuring that the documentation captured not only what the system does but why key decisions were made. I contributed feedback during prototype testing by identifying inconsistencies in early plots, organizing findings into clear summaries, and helping refine the questions we aimed to answer during evaluation. These contributions strengthened the project’s clarity, direction, and long-term usability.
